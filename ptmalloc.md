@@ -18,3 +18,6 @@
 
 ## Cache list
 <img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_cache_list.png" width="80%">
+
+## Arena
+<img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_arena.png" width="50%">
