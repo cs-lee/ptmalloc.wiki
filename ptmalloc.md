@@ -23,4 +23,4 @@
 <img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_arena.png" width="36%">
 
 ## malloc flow
-<img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_flow.png" width="100%">
+<img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_malloc_flow.png" width="100%">
