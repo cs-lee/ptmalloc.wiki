@@ -37,3 +37,20 @@
 ## M_TOP_PAD
 ## M_TRIM_THRESHOLD
 ## malloc_trim( )
+```c
+#include <stdlib.h>
+#include <malloc.h>
+
+int main()
+{
+    int *m;
+
+    m=(int*)malloc(1024*1024);
+
+    free(m);
+    
+    malloc_trim(0);
+    
+    return 0;
+}
+```
