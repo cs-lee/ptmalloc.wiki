@@ -10,23 +10,19 @@
            char *p;
 
            if (argc > 1) {
-               if (mallopt(M_CHECK_ACTION, atoi(argv[1])) != 1) {
+               if (mallopt(M_MMAP_THRESHOLD, 4096*8) != 1) {
                    fprintf(stderr, "mallopt() failed");
                    exit(EXIT_FAILURE);
                }
            }
 
-           p = malloc(1000);
+           p = malloc(4096*9);
            if (p == NULL) {
                fprintf(stderr, "malloc() failed");
                exit(EXIT_FAILURE);
            }
 
            free(p);
-           printf("main(): returned from first free() call\n");
-
-           free(p);
-           printf("main(): returned from second free() call\n");
 
            exit(EXIT_SUCCESS);
        }
