@@ -14,7 +14,7 @@
 <img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_chunk.png" width="100%">
 
 ## Chunk & Cache list
-<img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_chunk_and_cache_list.png" width="80%">
+<img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_chunk_and_cache_list.png" width="100%">
 
 ## Cache list
-<img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_chunk.png" width="100%">
+<img src="https://github.com/cs-lee/ptmalloc/blob/master/document/image/ptmalloc_cache_list.png" width="80%">
