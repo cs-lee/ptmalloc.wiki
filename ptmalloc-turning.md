@@ -41,7 +41,7 @@ int main()
 {
     int *m;
 
-    m=(int*)malloc(1024*1024);
+    m=(int*)malloc(36*1024);
 
     free(m);
     
